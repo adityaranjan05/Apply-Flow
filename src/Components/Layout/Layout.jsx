@@ -4,7 +4,7 @@ import Topbar from "./Topbar";
 
 function Layout() {
   return (
-    <div className="flex h-screen overflow-hidden bg-[#0B1020]">
+    <div className="flex h-screen overflow-hidden bg-[#20232B]">
       <Sidebar />
       <div className="flex-1 min-w-0 flex flex-col">
         <Topbar />

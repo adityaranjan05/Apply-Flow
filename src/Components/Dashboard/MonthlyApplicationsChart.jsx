@@ -74,14 +74,14 @@ const MonthlyApplicationsChart = () => {
     
     return (
         <>
-            <div className="bg-[#151D32] border border-[#27324A] rounded-2xl p-5 hover:border-[#4c628d] transition-all duration-200">
+            <div className="bg-[#292D37] border border-[#3A3F4B] rounded-2xl p-5 hover:border-[#3A3F4B] transition-all duration-200">
                 <div className="mb-6 flex gap-3 items-center">
-                    <ChartNoAxesCombined size={40} className="text-[#818CF8]" />
+                    <ChartNoAxesCombined size={40} className="text-[#F26A35]" />
                     <div>
-                        <h2 className="text-[#F8FAFC] text-lg font-semibold">
+                        <h2 className="text-[#F1F2F4] text-lg font-semibold">
                             Applications Overview
                         </h2>
-                        <p className="text-[#94A3B8] text-sm mt-1">
+                        <p className="text-[#A8AFBD] text-sm mt-1">
                             Your application activity over the last six months
                         </p>
                     </div>
@@ -93,17 +93,17 @@ const MonthlyApplicationsChart = () => {
                         <YAxis />
                         <Tooltip 
                             contentStyle={{
-                                backgroundColor: "#0F172A",
-                                border: "1px solid #27324A",
+                                backgroundColor: "#292D37",
+                                border: "1px solid #3A3F4B",
                                 borderRadius: "0.7rem",
-                                color: "#F8FAFC",
+                                color: "#F1F2F4",
                                 padding: "10px 14px"
                             }}
                         />
                         <Line
                             type="monotone"
                             dataKey="applications"
-                            stroke="#818CF8"
+                            stroke="#F26A35"
                         />
                     </LineChart>
                 </ResponsiveContainer>

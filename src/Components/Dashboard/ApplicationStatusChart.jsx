@@ -36,14 +36,14 @@ const ApplicationStatusChart = () => {
     
     return (
         <>
-            <div className="bg-[#151D32] border border-[#27324A] rounded-2xl p-5 hover:border-[#4c628d] transition-all duration-200">
+            <div className="bg-[#292D37] border border-[#3A3F4B] rounded-2xl p-5 hover:border-[#3A3F4B] transition-all duration-200">
                 <div className="mb-6 flex gap-5 items-center">
                     <ChartPie size={40} className="text-[#A78BFA]" />
                     <div>
-                        <h2 className="text-[#F8FAFC] text-lg font-semibold">
+                        <h2 className="text-[#F1F2F4] text-lg font-semibold">
                             Applications Status
                         </h2>
-                        <p className="text-[#94A3B8] text-sm mt-1">
+                        <p className="text-[#A8AFBD] text-sm mt-1">
                             A breakdown of your applications across different stages of the hiring process.
                         </p>
                     </div>
@@ -65,10 +65,10 @@ const ApplicationStatusChart = () => {
                         </Pie>
                         <Tooltip 
                             contentStyle={{
-                                backgroundColor: "#0F172A",
-                                border: "1px solid #27324A",
+                                backgroundColor: "#292D37",
+                                border: "1px solid #3A3F4B",
                                 borderRadius: "0.7rem",
-                                color: "#F8FAFC",
+                                color: "#F1F2F4",
                                 padding: "10px 14px"
                             }}
                         />

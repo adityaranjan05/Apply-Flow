@@ -18,20 +18,16 @@ const logos = {
 function Sidebar() {
   return (
     <aside className="px-3 py-4 shrink-0 h-screen">
-      <nav className="bg-[#0F172A] border border-[#27324A] px-5 py-6 w-64 h-full flex flex-col rounded-2xl shadow-lg">
+      <nav className="bg-[#191C23] border border-[#3A3F4B] px-5 py-6 w-64 h-full flex flex-col rounded-2xl shadow-lg">
         <div className="flex gap-3 w-full justify-center h-fit items-center shrink-0">
-          <div className="h-13 w-13 rounded-xl bg-gradient-to-br from-[#6366F1] to-[#7C3AED] flex items-center justify-center shadow-lg shadow-indigo-500/20">
-            <img
-              src="/logo.png"
-              alt="ApplyFlow logo"
-              className="h-10 w-10 object-contain"
-            />
+          <div className="h-10 w-10 rounded-lg bg-[#292D37] border border-[#3A3F4B] flex items-center justify-center">
+            <BriefcaseBusiness size={20} className="text-[#F26A35]" />
           </div>
 
-          <h1 className="text-[#F8FAFC] text-2xl font-semibold selection:bg-[#6366F1]/50">ApplyFlow</h1>
+          <h1 className="text-[#F1F2F4] text-2xl font-semibold selection:bg-[#F26A35]/50">ApplyFlow</h1>
         </div>
 
-        <div className="flex flex-col gap-2 mt-10 w-full selection:bg-[#6366F1]/50 selection:text-white/90">
+        <div className="flex flex-col gap-2 mt-10 w-full selection:bg-[#F26A35]/50 selection:text-[#F1F2F4]/90">
           {Object.entries(pages).map(([path, title]) => {
             return (
               <NavLink
@@ -41,8 +37,8 @@ function Sidebar() {
                 className={({ isActive }) =>
                   `flex items-center gap-3 w-full px-4 py-3 rounded-xl transition-colors duration-200  ${
                     isActive
-                      ? "bg-gradient-to-r from-[#252653] to-[#312E81] text-white  hover:from-[#312E81] hover:to-[#4338CA]"
-                      : "text-[#94A3B8] hover:bg-[#1E293B] hover:text-[#F8FAFC]"
+                      ? "bg-gradient-to-r from-[#F26A35] to-[#F26A35] text-[#F1F2F4]  hover:from-[#F26A35] hover:to-[#F26A35]"
+                      : "text-[#A8AFBD] hover:bg-[#303541] hover:text-[#F1F2F4]"
                   }`
                 }
               >
@@ -56,8 +52,8 @@ function Sidebar() {
                         className={({ isActive }) => 
                             `flex items-center gap-3 w-full px-4 py-3 rounded-xl transition-colors duration-200 ${
                                 isActive 
-                                    ? "bg-gradient-to-r from-[#252653] to-[#312E81] text-white  hover:from-[#312E81] hover:to-[#4338CA]" 
-                                    : "text-[#94A3B8] hover:bg-[#1E293B] hover:text-[#F8FAFC]"
+                                    ? "bg-gradient-to-r from-[#F26A35] to-[#F26A35] text-[#F1F2F4]  hover:from-[#F26A35] hover:to-[#F26A35]" 
+                                    : "text-[#A8AFBD] hover:bg-[#303541] hover:text-[#F1F2F4]"
                             }`
                         }
                     >
@@ -69,8 +65,8 @@ function Sidebar() {
                         className={({ isActive }) => 
                             `flex items-center gap-3 w-full px-4 py-3 rounded-xl transition-colors duration-200 ${
                                 isActive 
-                                    ? "bg-gradient-to-r from-[#252653] to-[#312E81] text-white  hover:from-[#312E81] hover:to-[#4338CA]" 
-                                    : "text-[#94A3B8] hover:bg-[#1E293B] hover:text-[#F8FAFC]"
+                                    ? "bg-gradient-to-r from-[#F26A35] to-[#F26A35] text-[#F1F2F4]  hover:from-[#F26A35] hover:to-[#F26A35]" 
+                                    : "text-[#A8AFBD] hover:bg-[#303541] hover:text-[#F1F2F4]"
                             }`
                         }
                     >
@@ -81,8 +77,8 @@ function Sidebar() {
                         className={({ isActive }) => 
                             `flex items-center gap-3 w-full px-4 py-3 rounded-xl transition-colors duration-200 ${
                                 isActive 
-                                    ? "bg-gradient-to-r from-[#252653] to-[#312E81] text-white  hover:from-[#312E81] hover:to-[#4338CA]" 
-                                    : "text-[#94A3B8] hover:bg-[#1E293B] hover:text-[#F8FAFC]"
+                                    ? "bg-gradient-to-r from-[#F26A35] to-[#F26A35] text-[#F1F2F4]  hover:from-[#F26A35] hover:to-[#F26A35]" 
+                                    : "text-[#A8AFBD] hover:bg-[#303541] hover:text-[#F1F2F4]"
                             }`
                         }
                     >
@@ -93,8 +89,8 @@ function Sidebar() {
                         className={({ isActive }) => 
                             `flex items-center gap-3 w-full px-4 py-3 rounded-xl transition-colors duration-200 ${
                                 isActive 
-                                    ? "bg-gradient-to-r from-[#252653] to-[#312E81] text-white  hover:from-[#312E81] hover:to-[#4338CA]" 
-                                    : "text-[#94A3B8] hover:bg-[#1E293B] hover:text-[#F8FAFC]"
+                                    ? "bg-gradient-to-r from-[#F26A35] to-[#F26A35] text-[#F1F2F4]  hover:from-[#F26A35] hover:to-[#F26A35]" 
+                                    : "text-[#A8AFBD] hover:bg-[#303541] hover:text-[#F1F2F4]"
                             }`
                         }
                     >

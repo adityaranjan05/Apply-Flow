@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
 ::selection {
-  background-color: rgba(99, 102, 241, 0.5);
-  color: #FFFFFF;
+  background-color: rgba(242, 106, 53, 0.5);
+  color: #F1F2F4;
 }
